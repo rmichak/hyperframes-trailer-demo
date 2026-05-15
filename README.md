@@ -6,9 +6,11 @@ This is a sample / reference project. The product is fictional.
 
 ## Watch the trailer
 
-[![Watch the trailer](docs/thumbnail.jpg)](docs/trailer.mp4)
+<video src="https://github.com/rmichak/hyperframes-trailer-demo/releases/download/v1.0.0/trailer.mp4" controls poster="docs/thumbnail.jpg" width="100%"></video>
 
-▶ **[docs/trailer.mp4](docs/trailer.mp4)** — 39 MB, 1080p30, 1:43.
+[![Watch the trailer](docs/thumbnail.jpg)](https://github.com/rmichak/hyperframes-trailer-demo/releases/download/v1.0.0/trailer.mp4)
+
+▶ **[Download trailer.mp4](https://github.com/rmichak/hyperframes-trailer-demo/releases/download/v1.0.0/trailer.mp4)** — 39 MB, 1080p30, 1:43. Hosted as a [GitHub Release asset](https://github.com/rmichak/hyperframes-trailer-demo/releases/tag/v1.0.0) (GitHub's web view can't display files this large inline; the release CDN can).
 
 <sub>Frame above is from the peak hit at 12.1s.</sub>
 
