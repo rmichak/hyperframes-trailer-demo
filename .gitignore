@@ -15,10 +15,13 @@ __pycache__/
 .thumbnails/
 .waveform-cache/
 
-# Render outputs
+# Render outputs (intermediate)
 renders/
 *.mp4
 *.webm
+# ...but commit the demo deliverables
+!docs/trailer.mp4
+!docs/*.mp4
 
 # Third-party assets — see README for where to download
 soundtrack.mp3

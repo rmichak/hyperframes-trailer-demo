@@ -4,6 +4,14 @@ A 103.6-second, 1920×1080 beat-synced product trailer built with [HyperFrames](
 
 This is a sample / reference project. The product is fictional.
 
+## Watch the trailer
+
+[![Watch the trailer](docs/thumbnail.jpg)](docs/trailer.mp4)
+
+▶ **[docs/trailer.mp4](docs/trailer.mp4)** — 39 MB, 1080p30, 1:43.
+
+<sub>Frame above is from the peak hit at 12.1s.</sub>
+
 ## Get the music
 
 The composition expects a file named `soundtrack.mp3` at the project root. It is **not** included in this repo (Pixabay's license discourages redistributing tracks as standalone files).
