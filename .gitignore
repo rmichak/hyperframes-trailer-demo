@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Python venv used by scripts/analyze.py
+.venv/
+__pycache__/
+*.pyc
+
+# HyperFrames Studio caches (regenerated automatically)
+.thumbnails/
+.waveform-cache/
+
+# Render outputs
+renders/
+*.mp4
+*.webm
+
+# Third-party assets — see README for where to download
+soundtrack.mp3
